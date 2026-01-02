@@ -1,0 +1,18 @@
+[package]
+name = "font-convert"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust font converter and subsetter for TTF/OTF/WOFF/WOFF2, optimized for web embedding"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/olatunbosunoyeleke94/font-convert"  
+keywords = ["font", "subset", "woff2", "ttf", "web"]
+categories = ["multimedia::encoding", "command-line-utilities"]
+
+[dependencies]
+fontcull = "2.0.0"
+clap = { version = "4.5", features = ["derive"] }
+flate2 = { version = "1.0", features = ["zlib"] }
+
+[[bin]]
+name = "font-convert"
+path = "src/main.rs"

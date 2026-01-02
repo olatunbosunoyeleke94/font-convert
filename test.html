@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Font Subset Test</title>
+  <style>
+    @font-face {
+      font-family: 'HelloFont';
+      src: url('hello.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      font-family: 'HelloFont', sans-serif;
+      font-size: 48px;
+      margin: 50px;
+      background: #f0f0f0;
+      color: #333;
+    }
+    .demo {
+      margin: 40px 0;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="demo">
+    Hello World! café 🦀
+  </div>
+  <div class="demo">
+    The quick brown fox jumps over the lazy dog.
+  </div>
+  <div class="demo">
+    Numbers: 1234567890 !?.,'
+  </div>
+  <p><small>Font loaded from hello.woff2 (4 KB!)</small></p>
+</body>
+</html>
